@@ -1,0 +1,21 @@
+[{
+    "name":"anuj",
+    "age":"20",
+    "isEmployed":true
+}]
+[{
+    "name":"aman",
+    "age":"34",
+    "isEmployed":false
+    
+}]
+[{
+    "name":"sandy",
+    "age":"32",
+    "isEmployed":true
+}]
+[{
+    "name":"ashish",
+    "age":"34",
+    "isEmployed":true
+}]

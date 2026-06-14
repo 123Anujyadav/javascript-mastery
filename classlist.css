@@ -1,0 +1,23 @@
+#myH1{
+    font-size: 5rem;
+}
+#myButtons{
+    font-size: 4rem;
+    margin: 10px;
+    border: none;
+    padding: 10px 15px;
+
+}
+.enabled{
+    background-color: rgba(0, 0, 255, 0.4);
+    color:wheat
+}
+.hover{
+    box-shadow: 0 0 10px grey;
+    font-weight: bold;
+}
+.disabled{
+    background-color: goldenrod;
+    color: grey;
+
+}

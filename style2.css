@@ -1,0 +1,40 @@
+#container{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+}
+button{
+    font-size: 1.5rem;
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(20, 20, 177);
+    color: wheat;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(20, 20, 84);
+
+}
+button:active{
+    background-color: rgb(10, 10, 36);
+    
+}
+input{
+    font-size: 2rem;
+    width: 150px;
+    text-align: center;
+    font-weight: bold;
+
+}
+
+#diceResult{
+    margin:25px;
+}
+#diceImages img{
+    width: 150px;
+    margin: 5px;
+    
+}
